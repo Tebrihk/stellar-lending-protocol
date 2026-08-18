@@ -1,3 +1,5 @@
+
+<!-- fix(#7): reduce redundant storage reads in settle loop -->
 # Development Notes
 
 
